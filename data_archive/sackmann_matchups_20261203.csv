@@ -1,0 +1,32 @@
+TournamentName,TournamentURL,Round,Player1Name,Player2Name,Player1_Match_Prob,Player2_Match_Prob,Player1_Match_Odds,Player2_Match_Odds,ModelName,ScrapeTimestampUTC
+Temucochallenger,http://www.tennisabstract.com/current/2026TemucoChallenger.html,R16,Federico Agustin Gomez,Javier Barranco Cosano,56.1,43.9,1.78,2.28,Sackmann,2026-12-03 05:53:17 UTC
+Temucochallenger,http://www.tennisabstract.com/current/2026TemucoChallenger.html,R16,Ivan Dreycopp,Lucio Ratti,62.4,37.6,1.6,2.66,Sackmann,2026-12-03 05:53:17 UTC
+Temucochallenger,http://www.tennisabstract.com/current/2026TemucoChallenger.html,R16,Gonzalo Villanueva,Maxime Janvier,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
+Temucochallenger,http://www.tennisabstract.com/current/2026TemucoChallenger.html,R16,Ryan Dickerson,Paulo Andre Saraiva Dos Santos,0.0,100.0,,1.0,Sackmann,2026-12-03 05:53:17 UTC
+Bogotaloslagartos Challenger,http://www.tennisabstract.com/current/2026Bogota(LosLagartos)Challenger.html,R16,Facundo Mena,Lorenzo Claverie,69.1,30.9,1.45,3.24,Sackmann,2026-12-03 05:53:17 UTC
+Bogotaloslagartos Challenger,http://www.tennisabstract.com/current/2026Bogota(LosLagartos)Challenger.html,R16,Miguel Tobon,Radu David Turcanu,31.0,69.0,3.23,1.45,Sackmann,2026-12-03 05:53:17 UTC
+Bogotaloslagartos Challenger,http://www.tennisabstract.com/current/2026Bogota(LosLagartos)Challenger.html,R16,Valerio Aboian,Johan Alexander Rodriguez Rodriguez,71.6,28.4,1.4,3.52,Sackmann,2026-12-03 05:53:17 UTC
+Bogotaloslagartos Challenger,http://www.tennisabstract.com/current/2026Bogota(LosLagartos)Challenger.html,R16,Sergio Luis Hernandez Ramirez,Franco Agamenone,46.4,53.6,2.16,1.87,Sackmann,2026-12-03 05:53:17 UTC
+Bogotaloslagartos Challenger,http://www.tennisabstract.com/current/2026Bogota(LosLagartos)Challenger.html,R16,Felipe Meligeni Alves,Samuel Heredia,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
+Bogotaloslagartos Challenger,http://www.tennisabstract.com/current/2026Bogota(LosLagartos)Challenger.html,R16,Stefan Horia Haita,Murkel Alejandro Dellien Velasco,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
+Somabaychallenger,http://www.tennisabstract.com/current/2026SomaBayChallenger.html,R16,Viktor Durasovic,Faris Zakaryia,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
+Somabaychallenger,http://www.tennisabstract.com/current/2026SomaBayChallenger.html,R16,Yanaki Milev,Svyatoslav Gulin,0.0,100.0,,1.0,Sackmann,2026-12-03 05:53:17 UTC
+Somabaychallenger,http://www.tennisabstract.com/current/2026SomaBayChallenger.html,R16,Giles Hussey,Leo Borg,81.8,18.2,1.22,5.49,Sackmann,2026-12-03 05:53:17 UTC
+Somabaychallenger,http://www.tennisabstract.com/current/2026SomaBayChallenger.html,R16,Anton Arzhankin,Marwan Ehab,50.0,50.0,2.0,2.0,Sackmann,2026-12-03 05:53:17 UTC
+Somabaychallenger,http://www.tennisabstract.com/current/2026SomaBayChallenger.html,R16,Filip Misolic,Jelle Sels,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
+Hersonissos5Challenger,http://www.tennisabstract.com/current/2026Hersonissos5Challenger.html,R32,Philip Henning,Petros Tsitsipas,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
+Hersonissos5Challenger,http://www.tennisabstract.com/current/2026Hersonissos5Challenger.html,R32,Benjamin Pietri,Luca Castagnola,66.7,33.3,1.5,3.0,Sackmann,2026-12-03 05:53:17 UTC
+Hersonissos5Challenger,http://www.tennisabstract.com/current/2026Hersonissos5Challenger.html,R32,Mykyta Mashtakov,Pierluigi Basile,0.0,100.0,,1.0,Sackmann,2026-12-03 05:53:17 UTC
+Hersonissos5Challenger,http://www.tennisabstract.com/current/2026Hersonissos5Challenger.html,R32,Imanol Lopez Morillo,Alejo Sanchez Quilez,37.3,62.7,2.68,1.59,Sackmann,2026-12-03 05:53:17 UTC
+Hersonissos5Challenger,http://www.tennisabstract.com/current/2026Hersonissos5Challenger.html,R16,Ryan Peniston,Pavlos Tsitsipas,85.1,14.9,1.18,6.71,Sackmann,2026-12-03 05:53:17 UTC
+Hersonissos5Challenger,http://www.tennisabstract.com/current/2026Hersonissos5Challenger.html,R32,Dimitris Sakellaridis,Oleksii Krutykh,0.0,100.0,,1.0,Sackmann,2026-12-03 05:53:17 UTC
+Hersonissos5Challenger,http://www.tennisabstract.com/current/2026Hersonissos5Challenger.html,R32,Federico Arnaboldi,Alexander Vasilev,0.0,100.0,,1.0,Sackmann,2026-12-03 05:53:17 UTC
+Chisinauindoorschallenger,http://www.tennisabstract.com/current/2026ChisinauIndoorsChallenger.html,R16,Kilian Feldbausch,Lorenzo Rottoli,89.4,10.6,1.12,9.43,Sackmann,2026-12-03 05:53:17 UTC
+Chisinauindoorschallenger,http://www.tennisabstract.com/current/2026ChisinauIndoorsChallenger.html,R16,Kai Wehnelt,Daniel De Jonge,45.4,54.6,2.2,1.83,Sackmann,2026-12-03 05:53:17 UTC
+Chisinauindoorschallenger,http://www.tennisabstract.com/current/2026ChisinauIndoorsChallenger.html,R16,Luka Talan Lopatic,Nikita Bilozertsev,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
+Chisinauindoorschallenger,http://www.tennisabstract.com/current/2026ChisinauIndoorsChallenger.html,R16,Radu Albot,Jack Loge,0.0,100.0,,1.0,Sackmann,2026-12-03 05:53:17 UTC
+Trnavachallenger,http://www.tennisabstract.com/current/2026TrnavaChallenger.html,R16,Kenta Miyoshi,Gavin Young,50.6,49.4,1.98,2.02,Sackmann,2026-12-03 05:53:17 UTC
+Trnavachallenger,http://www.tennisabstract.com/current/2026TrnavaChallenger.html,R16,Daniel Siniakov,Matthew William Donald,37.9,62.1,2.64,1.61,Sackmann,2026-12-03 05:53:17 UTC
+Trnavachallenger,http://www.tennisabstract.com/current/2026TrnavaChallenger.html,R16,Carlo Alberto Caniato,Ivan Ivanov,0.0,100.0,,1.0,Sackmann,2026-12-03 05:53:17 UTC
+Trnavachallenger,http://www.tennisabstract.com/current/2026TrnavaChallenger.html,R16,Max Wiskandt,Duncan Chan,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
+Trnavachallenger,http://www.tennisabstract.com/current/2026TrnavaChallenger.html,R16,Milos Karol,Petr Brunclik,100.0,0.0,1.0,,Sackmann,2026-12-03 05:53:17 UTC
